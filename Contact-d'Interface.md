@@ -5,6 +5,20 @@ Tout utilisateur non autorisé recevra un 401 - réponse non autorisé à toute 
 
 Toute erreur de serveur interne qui n'est pas due à une mauvaise requête retourne une réponse 500.
 
+# Principe de fonctionnement 
+
+## Échange client serveur basé sur un cache Web 
+Un cache Web se tient entre un serveur Web et un client, Le cache se positionne dans un niveau architectural et observe le va-et-vient des requêtes en enregistrant pour lui-même des copies des réponses — comme des pages HTML, des images et des fichiers. Par la suite, si une autre requête pour la même adresse URL se présente , il pourra utiliser la réponse qu'il détient au lieu de la réclamer à nouveau au serveur original.
+
+On utilise des caches Web pour deux raisons principales :
+
+*  Pour réduire le temps d'attente de la réponse du serveur original. Le Web semble plus réactif.
+*  Pour réduire le trafic des réseaux — Puisqu'on réutilise les contenus, la bande passante consommée par le client est réduite.
+
+## Diagramme de séquence  
+![title Accès au contenu  media note right of Afficheur: Écran multimédia ou E-papier  Terminal->Serveur: Requête d'un Media  Serveur->Serveur: Vérification si la ressource \na été modifiée opt Si vérification est déléguée au serveur     Serveur->Serveur: Vérification des coordonnées du terminal     Serveur->Serveur: Choix du media approprié end alt 200 - OK     Serveur->Terminal: Etag header \n Le contenu du media demandé retourné comme un tableau d'octets.     Terminal->Afficheur: Afficher l'image téléchargée. else 304 - Not Modified     Serveur->Terminal: Etag header     Terminal->Afficheur: Afficher l'image depuis le cache local end ](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQWNjw6hzIGF1IGNvbnRlbnUgIG1lZGlhCm5vdGUgcmlnaHQgb2YgQWZmaWNoZXVyOiDDiWNyYW4gbXVsdGltw6lkaWEgb3UgRS1wYXBpZXIgClRlcm1pbmFsLT5TZXJ2AC4FUmVxdcOqdGUgZCd1biBNZWRpYSAKABcHABwLVsOpcmlmaWNhdGlvbiBzaSBsYSByZXNzb3VyY2UgXG5hIMOpdMOpIG1vZGlmacOpZQpvcHQgU2kgdgAsDWVzdCBkw6lsw6lndcOpZSBhdSBzAIEEBgogICAgAFggZGVzIGNvb3Jkb25uw6llcyBkdSB0AIFNBwAqF0Nob2l4IGR1AII1BiBhcHByb3ByacOpCmVuZAphbHQgMjAwIC0gT0sAdA4AgiMIOiBFdGFnIGhlYWRlciBcbiBMZQCDBgkATQlkZW1hbmTDqSByZXRvdXJuw6kgY29tbWUgdW4gdGFibGVhdSBkJ29jdGV0cy4AgWUFAIMACgCDNAsAg0MHciBsJ2ltYWdlIHQAgiYFY2hhcmfDqWUuCmVsc2UgMzA0IC0gTm90IE0AgmgFZWQAgRcjAEorZGVwdWlzIGxlIGNhY2hlIGxvY2FsAIIpBQ&s=napkin)
+
+
 # Gestion des contenus
 
 ## Lister les contenus disponibles
