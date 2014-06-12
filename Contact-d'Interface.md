@@ -45,7 +45,7 @@ Propriété | Détailles
 :-- | :--
 Chemin | **_`/Campaings/{campaingId}/Tasks/{latitude}/{longitude}`_**
 Méthode | **GET**
-Entêtes | `Accept` - [Optional] doit être `*/* ou video/* ou image/*`  cela permet de spécifier le type de contenu que le terminal est capable de diffuser. <br>`Tenant` - [Required] pour l'auentification <br> `If-None-Match` - [Optional] permet de vérifier si le media est différent du media qui est présent dans le cache local 
+Entêtes | `Accept` - [facultatif] doit être `*/* ou video/* ou image/*`  cela permet de spécifier le type de contenu que le terminal est capable de diffuser. <br>`Tenant` - [Required] pour l'auentification <br> `If-None-Match` - [facultatif] permet de vérifier si le media est différent du media qui est présent dans le cache local 
 Réponses |   `200 - OK` si aucun entête `If-None-Match` a été spécifié ou si l'entête If-None-Match a été spécifié mais ne correspond pas à la etag actuelle des ressources. <br>`304 - Not Modified` si l'en-tête `If-None-Match` a été spécifiée et correspond à la `Etag` actuelle des ressources. 
 Réponses d'erreur | `400` - La syntaxe de la demande était invalide en raison d'un entête `Tenant` manquant ou vide. L'entête de réponse Content-Type sera application/JSON. Le corps de la réponse donnera une raison de l'échec. <br>`404` - La ressource media demandé n'a pas été trouvé. <br>`406` - Le client a fourni un entête `Accept` invalide. 
 Entêtes Réponse | `Content-Type - image/*`  ou un type de médias valide correspondant à un media. <br>`Etag `- une représentation de la version actuelle de la ressource (sur la base du contenu de media sur le serveur). 
@@ -60,12 +60,47 @@ Propriété | Détailles
 :-- | :--
 Chemin | **_`/Campaings/{campaingId}/Tasks/{TaskId}/{MediaId}`_**
 Méthode | **GET**
-Entêtes | `Accept` - [Optional] doit être `*/* ou video/* ou image/*`  cela permet de spécifier le type de contenu que le terminal souhaite récupérer. <br>`Tenant` - [Required] pour l'auentification <br> `If-None-Match` - [Optional] permet de vérifier si le media est différent du media qui est présent dans le cache local 
+Entêtes | `Accept` - [facultatif] doit être `*/* ou video/* ou image/*`  cela permet de spécifier le type de contenu que le terminal souhaite récupérer. <br>`Tenant` - [Required] pour l'auentification <br> `If-None-Match` - [facultatif] permet de vérifier si le media est différent du media qui est présent dans le cache local 
 Réponses |  `200 - OK` si aucun entête `If-None-Match` a été spécifié ou si l'entête If-None-Match a été spécifié mais ne correspond pas à la etag actuelle des ressources. <br>`304 - Not Modified` si l'en-tête `If-None-Match` a été spécifiée et correspond à la `etag` actuelle des ressources. 
 Réponses d'erreur | `400` - La syntaxe de la demande était invalide en raison d'un entête `Tenant` manquant ou vide. L'entête de réponse Content-Type sera application/JSON. Le corps de la réponse donnera une raison de l'échec. <br>`404` - La ressource media demandé n'a pas été trouvé. <br>`406` - Le client a fourni un entête `Accept` invalide. 
 Entêtes Réponse | `Content-Type - image/*`  ou un type de médias valide correspondant à un media. <br>`Etag `- une représentation de la version actuelle de la ressource (sur la base du contenu de media sur le serveur). 
 Corps Réponse | Le contenu du media demandé retourné comme un tableau d'octets.
 Commentaire | Permet de récupérer le media a un media spécifique 
+
+
+# Glossaire
+## Conventions
+* **Client** - Application client.
+* **Statut** - Code HTTP pour les status de réponse.
+* Toutes les réponses possibles sont énumérés sous la rubrique «réponses» pour chaque méthode. Une seule réponse est émise par le serveur suite à chaque requête.
+* Tous réponse sont au format JSON ou bien MIME.
+* Tous les paramètres de la requête sont obligatoires à moins explicitement marqué comme [facultatif]
+
+## Codes de statut
+Tous les codes de statut sont des codes de statut HTTP standard. Ceux ci-dessous sont utilisés dans cette API.
+
+2XX - Succès d'un certain type
+3XX - Ressource gérée par un cache
+4XX - Une erreur s'est produite au niveau client
+5XX - Une erreur s'est produite au niveau serveur
+
+Code du statut | Description
+:--: | :--
+200 | OK
+201 | Connecté
+202 | Demande acceptée et ajouté à la file d'attente pour exécution
+304 | Document non modifié depuis la dernière requête
+400 | Mauvaise demande
+401 | Échec de l'authentification
+403 | interdit
+404 | Ressource introuvable
+405 | Méthode non autorisée
+409 | conflit
+412 | condition Échec
+413 | Requête trop grande
+500 | Erreur interne du serveur
+501 | non mise en œuvre
+503 | service non disponible
 
 # Références
 Technologie | Référence
