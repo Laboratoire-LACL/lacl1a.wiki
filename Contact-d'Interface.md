@@ -31,7 +31,7 @@ Entêtes | `Cache-Control` - peut être utilisé avec la valeur no-cache.
 Réponses | `200 - OK`
 Réponses d'erreur | `404 `- La ressource est introuvable. <br> `406 `- La donnée Accepter n'était pas vide et n'était pas un type de support acceptable.
 Entêtes Réponse | n/a
-Corps Réponse |  eg: `[{url:'/Campaings/1a-1a/Tasks/2b-2b/nomMedia.png', zone:{latitude: '1111.11', longitude:'222.22', radus:'33'} }]`
+Corps Réponse |  eg: `[{url:'/Campaings/1a-1a/Tasks/2b-2b/nomMedia.png',type: 'image/png', zone:{latitude: '1111.11', longitude:'222.22', radus:'33'} }]`
 Commentaire | Lister les URLs de médias disponibles
 
 
@@ -52,7 +52,7 @@ Entêtes Réponse | `Content-Type - image/*`  ou un type de médias valide corre
 Corps Réponse | Le contenu du media demandé retourné comme un tableau d'octets.
 Commentaire | Permet de récupérer le media correspondant a la zone actuelle 
 
-### récupérer directement le media par son lien direct
+### Récupérer directement le media par son lien direct
 
 Ce cas d'utilisation suppose que le terminal gère l'algorithme de résolution du media en local est demande directement une ressource media parmi les URL retournées par avec la liste des médias disponibles 
 
