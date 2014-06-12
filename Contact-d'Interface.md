@@ -20,8 +20,14 @@ On utilise des caches Web pour deux raisons principales :
 
 
 # Gestion des contenus
+Vous pouvez gérer l'ensemble des contenus media depuis un ordinateur ou un terminal, grâce aux services offerts par le serveur.
+Il est possible d'importer les contenus enregistrés sur serveur vers un terminal, mais également lister les fichiers de votre disponible sur votre serveur.
+
+Profitez de vos contenus partout, à tout moment et depuis n'importe quel Terminal autorisé. Vous pouvez lister et récupérer à distance vos photos, vos vidéos ou vos documents stockés sur le serveur ou sur un espace de stockage en ligne (Cloud) a la condition que les contenus soient enregistrés sur la plateforme dans le cadre d'une campagne . 
 
 ## Lister les contenus disponibles
+Nous allons voir ici comment afficher la liste des media.
+Afin de récupérer un flux Json contenant l'ensemble des médias nous devons utiliser la méthode qui est décrite dans le tableau suivant :
 
 Propriété | Détailles 
 :-- | :--
