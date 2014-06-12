@@ -79,10 +79,10 @@ Commentaire | Permet de récupérer le media a un media spécifique
 ## Codes de statut
 Tous les codes de statut sont des codes de statut HTTP standard. Ceux ci-dessous sont utilisés dans cette API.
 
-2XX - Succès d'un certain type
-3XX - Ressource gérée par un cache
-4XX - Une erreur s'est produite au niveau client
-5XX - Une erreur s'est produite au niveau serveur
+* 2XX - Succès d'un certain type
+* 3XX - Ressource gérée par un cache
+* 4XX - Une erreur s'est produite au niveau client
+* 5XX - Une erreur s'est produite au niveau serveur
 
 Code du statut | Description
 :--: | :--
