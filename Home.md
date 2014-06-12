@@ -7,6 +7,9 @@ La deuxième partie appelée « Passerelle » est une application embarquée sur
 ## Serveur 
 La dernière partie appelée « Serveur »  est un cloud privé hébergé sur une machine sous Ubuntu [8] avec la couche OpenStack [9]. Le Serveur est une application web Restful [6] qui offre une IHM AngularJS [10] qui permet l’uploader les Contenus multimédias, de gérer les campagnes d’affichage et de configurer des plages de clés de contrôle valides. Cette IHM communique avec un contrôleur Restlet [11] qui expose des web services REST qui exposent les nécessaires à l’IHM et à la Passerelle. Les données sont accessibles avec une couche JPA2 [12] et sont enregistrées à la fois dans une base MySql [13] et une base MongoDB [14] hébergées sur le cloud privé. L’application web s’exécutera sur un serveur Tomcat [15] déployé sur une des VM [16] du cloud privé.       
 
+# Publications :
+[Mobile Agent for Nomadic Devices](http://www.thinkmind.org/download.php?articleid=mobility_2013_3_30_40065)
+
 # Références :
 
 * [1] Mahmoudi, Charif, Fabrice Mourlin, and Guy-Lahlou Djiken. "Mobile Agent for Nomadic Devices." MOBILITY 2013, The Third International Conference on Mobile Services, Resources, and Users. 2013.
