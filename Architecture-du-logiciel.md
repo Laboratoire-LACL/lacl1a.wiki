@@ -6,7 +6,7 @@ Le document d’architecture logiciel est destiné à l’architecte, aux concep
 ## Références
 * Sujet du projet
 * Document Vision 1.1
-* Modèle des cas d’utilisation (TBD)
+* Modèle des cas d’utilisation
 * Cours d’architectures distribuées
 * Cours Ingénierie des Systèmes
 
@@ -30,11 +30,15 @@ Le dispositif contient un périphérique d’affichage qui en deux modèles : Un
 * **CU8** : synchronisation distante du contenu
 * **CU9** : gestion des campagnes d’affichage
 * **CU10** : intégration avec les systèmes des régies publicitaire et éditeurs de contenu.
-## Besoins non fonctionnels
-Cette section décrit les qualités et les contraintes importantes pour l’architecture du logiciel :
 
-### Performance :
-Temps de réponse : Le logiciel devra accomplir les fonctions relatives au moyen de transport demandées en un minimum de temps. Ce temps ne devra pas dépasser la seconde sans avertissement. Pour les fonctions qui dépasseraient cette limite, il est impératif d'en avertir l'utilisateur par une boite de dialogue ou vibration, et si possible de le tenir au courant de l'avancée des travaux.
+## Besoins non fonctionnels
+Cette section décrit les qualités et les contraintes importantes pour l’architecture du logiciel
+
+### Performance
+À cause de la limitation en ressources des systèmes embarqués, il est important de prendre en compte les performances de la partie embarquée de l'application
+
+### Temps de réponse
+Le logiciel devra accomplir les fonctions relatives au moyen de transport demandées en un minimum de temps. Ce temps ne devra pas dépasser la seconde sans avertissement. Pour les fonctions qui dépasseraient cette limite, il est impératif d'en avertir l'utilisateur par une boite de dialogue ou vibration, et si possible de le tenir au courant de l'avancée des travaux.
 
 # Structure 
 Cette section décrit la structure statique de la vue logique de l’architecture, en montrant les composants, leurs interconnexions et les interfaces offertes par ces composants.
