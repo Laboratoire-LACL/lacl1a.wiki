@@ -1,1 +1,17 @@
+# Introduction
+## Objectifs
+Ce document permet de fixer les limites du système, déterminer les rôles et les grandes catégories d ’ utilisation. Son objectif est de déterminer ce que le système devra faire et mais pas comment il devra le faire. Il exprime un point de vue de l’utilisateur les exigences non fonctionnelles afin de décrire textuellement les interactions.
+## Portée
+Le document d’architecture logiciel est destiné à l’architecte, aux concepteurs et aux superviseurs du projet. Toute modification sur le document d’architecture du logiciel sera répercutée sur l’architecture logiciel.
+
+# Objectif du logiciel
+## Contexte
+L’objectif du projet LACL1A est d’améliorer l’expérience de transport des personnes. Pour ce faire, on conçoit un dispositif embarqué qui doit équiper les véhicules pour les intégrer à l’internet des objets. Une fois installé et connecté, le dispositif permet aux usagers de profiter des services exposés localement par connexion sans fil directe ou bien accéder à un sous ensemble de ces services par internet. Les services évoluent avec le temps selon la stratégie du gérant du parc de transport et du matériel installé sur le véhicule.
+# Cas D'utilisation
+## Diagramme
 ![Diagram](http://www.heberger-image.fr/data/images/79937_Untitled_Diagram.png)
+## Détailles
+
+Cas D'utilisation | Description
+:--: | :--
+**UC1** | TODO
