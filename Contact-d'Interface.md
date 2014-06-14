@@ -74,6 +74,60 @@ Corps Réponse | Le contenu du media demandé retourné comme un tableau d'octet
 Commentaire | Permet de récupérer le media a un media spécifique 
 
 
+
+
+# Gestion des campagnes
+Vous pouvez gérer l'ensemble des campagnes depuis un ordinateur grâce aux services offerts par le serveur. 
+
+## Lister les campagnes disponibles
+Nous allons voir ici comment afficher la liste des campagnes.
+Afin de récupérer un flux Json contenant l'ensemble des campagnes nous devons utiliser la méthode qui est décrite dans le tableau suivant :
+
+Propriété | Détailles 
+:-- | :--
+Chemin | **_`/Campaings`_**
+Méthode | **GET**
+Entêtes | `Cache-Control` - peut être utilisé avec la valeur no-cache. 
+Réponses | `200 - OK`
+Réponses d'erreur | `404 `- La ressource est introuvable. <br> `406 `- La donnée Accepter n'était pas vide et n'était pas un type de support acceptable.
+Entêtes Réponse | n/a
+Corps Réponse |  eg: `[{latitude: '1111.11', longitude:'222.22', radius:'33', status: 'ENCOURS', nom:'C1'}]`
+Commentaire | Lister les campagnes disponibles
+
+
+## Récupérer les détailles d'une campagne
+Afin de récupérer un flux Json contenant les détailles d'une campagne nous devons utiliser la méthode qui est décrite dans le tableau suivant :
+
+Propriété | Détailles 
+:-- | :--
+Chemin | **_`/Campaings/{campaingId}/`_**
+Méthode | **GET**
+Entêtes | `Cache-Control` - peut être utilisé avec la valeur no-cache. 
+Réponses | `200 - OK`
+Réponses d'erreur | `404 `- La ressource est introuvable. <br> `406 `- La donnée Accepter n'était pas vide et n'était pas un type de support acceptable.
+Entêtes Réponse | n/a
+Corps Réponse |  eg: `{latitude: '1111.11', longitude:'222.22', radius:'33', status: 'ENCOURS', nom:'C1'}`
+Commentaire | Récupérer les détailles d'une campagne
+
+
+## Enregistrer une nouvelle campagne
+Afin d'enregistrer une campagne, nous devons utiliser la méthode qui est décrite dans le tableau suivant :
+
+Propriété | Détailles 
+:-- | :--
+Chemin | **_`/Campaings/{campaingId}/`_**
+Méthode | **POST**
+Entêtes | `Cache-Control` - peut être utilisé avec la valeur no-cache. 
+Réponses | `200 - OK`
+Réponses d'erreur | `404 `- La ressource est introuvable. <br> `406 `- La donnée Accepter n'était pas vide et n'était pas un type de support acceptable.
+Entêtes Réponse | n/a
+Corps Requête |  eg: `{latitude: '1111.11', longitude:'222.22', radius:'33', status: 'ENCOURS', nom:'C1'}`
+Commentaire | Enregistrement  d'une campagne
+
+
+
+# Glossaire
+
 # Glossaire
 ## Conventions
 * **Client** - Application client.
