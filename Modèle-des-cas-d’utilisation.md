@@ -15,3 +15,4 @@ L’objectif du projet LACL1A est d’améliorer l’expérience de transport de
 Cas D'utilisation | Description
 :--: | :--
 **UC1** | TODO
+**UC9** | TODO : ERIC : Description + diag. seq.
