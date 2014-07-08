@@ -89,7 +89,7 @@ Chemin | **_`/Campaings`_**
 Méthode | **GET**
 Entêtes | `Cache-Control` - peut être utilisé avec la valeur no-cache. 
 Réponses | `200 - OK`
-Réponses d'erreur | `404 `- La ressource est introuvable. <br> `406 `- La donnée Accepter n'était pas vide et n'était pas un type de support acceptable.
+Réponses d'erreur | `404 `- La ressource est introuvable. <br> `406 `- La donnée Acceptée n'était pas vide et n'était pas un type de support acceptable.
 Entêtes Réponse | n/a
 Corps Réponse |  eg: `[{latitude: '1111.11', longitude:'222.22', radius:'33', status: 'ENCOURS', nom:'C1'}]`
 Commentaire | Lister les campagnes disponibles
