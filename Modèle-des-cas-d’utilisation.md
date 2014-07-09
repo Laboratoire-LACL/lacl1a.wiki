@@ -16,9 +16,9 @@ Cas D'utilisation | Description
 :--: | :--
 **UC1** | TODO
 **UC9** | L’utilisateur arrive sur la page d’accueil du site de  <<liveBus>>, et là il a la possibilité de s’authentifier s’il est déjà un abonné ou bien de s’enregistrer afin de pouvoir créer une campagne. L’algorithme si après décrit les différentes étapes à suivre pour la création d’une campagne, selon le statut de visiteur qui arrive sur la page web de la lacl1a.
-	L’utilisateur s’authentifie, s’il a un déjà un compte ou créer un compte. 
-	Une fois l’authentification ou la création du compte faite, il sera redirigé vers la page d’accueil de son espace client. Dans cette page, il pourra voir le récapitulatif des différentes campagnes qu’il a déjà lancé et il pourra voir pour chaque campagne déjà créée : le nom de la campagne, la date de lancement, le périmètre où sera diffusée la campagne et l’état de la campagne : Active, terminé, en attente de lancement, et il a aussi la possibilité de créer une nouvelle campagne s’il le souhaite.
-	en cliquant sur le bouton New Campaign , une fois qu’il clique sur ce bouton une nouvelle page est affichée et là il doit renseigner tous les champs du formulaire, sinon il n’aura pas la possibilité d’enregistrer et de faire valider sa campagne. 
+	L’utilisateur s’authentifie, s’il a un déjà un compte ou créer un compte. 
+	Une fois l’authentification ou la création du compte faite, il sera redirigé vers la page d’accueil de son espace client. Dans cette page, il pourra voir le récapitulatif des différentes campagnes qu’il a déjà lancé et il pourra voir pour chaque campagne déjà créée : le nom de la campagne, la date de lancement, le périmètre où sera diffusée la campagne et l’état de la campagne : Active, terminé, en attente de lancement, et il a aussi la possibilité de créer une nouvelle campagne s’il le souhaite.
+	en cliquant sur le bouton New Campaign , une fois qu’il clique sur ce bouton une nouvelle page est affichée et là il doit renseigner tous les champs du formulaire, sinon il n’aura pas la possibilité d’enregistrer et de faire valider sa campagne. 
 Si l’utilisateur a bien renseigner tous les champs du formulaire, et ajouter un fichier adéquat (.jpeg, jpg …), il sera redirigé vers la page de récapitulatif de ses campagnes où il peut éventuellement à voir les détails de la campagne ou porter des modifications à une campagne qu’il vient de créer ou qui est encours de diffusion.
 
 ##Cas d'utilisation UC9: Création d'une campagne
