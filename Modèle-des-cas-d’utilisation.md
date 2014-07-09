@@ -21,4 +21,6 @@ Cas D'utilisation | Description
 
 Numéro | Description 
 :-- | :--
-1| l'utilisateur clique sur le bouton nouvelle campagne
+1 | l'utilisateur clique sur le bouton nouvelle campagne
+2 | Il remplit le formulaire de création de campagne et clique sur le bouton enregister
+3 | le serveur réçoit les informations et les transfert à son tour à la base de données (mongolbas)
