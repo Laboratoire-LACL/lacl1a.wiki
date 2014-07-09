@@ -16,3 +16,4 @@ Cas D'utilisation | Description
 :--: | :--
 **UC1** | TODO
 **UC9** | TODO : ERIC : Description + diag. seq.
+##cas d'utilisation UC9: Création d'une campagne
