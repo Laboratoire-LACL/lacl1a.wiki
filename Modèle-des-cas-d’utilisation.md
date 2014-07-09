@@ -16,7 +16,7 @@ Cas D'utilisation | Description
 :--: | :--
 **UC1** | TODO
 **UC9** | TODO : ERIC : Description + diag. seq.
-##cas d'utilisation UC9: Création d'une campagne
+##Cas d'utilisation UC9: Création d'une campagne
 ![title création d'une campagne broswer->broswer: (1) clique "new campaign", nouvelle fenetre d'enregistrement broswer->serveur: (2) remplissage du formulaire et soumission au serveur serveur->mongolabs: (3) envoie des informations sur mongolabs mongolabs->mongolabs: (4) persistance des informations mongolabs->serveur: (5) renvoie l'id de nouvelle campagne serveur->broswer: (6) renvoie toutes les campagnes de l'utilisateur broswer->broswer: (7) affichage de la page d'accueil avec récapitulatif des capagnes](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgY3LDqWF0aW9uIGQndW5lIGNhbXBhZ25lCgpicm9zd2VyLT4AAgc6ICgxKSBjbGlxdWUgIm5ldwAmBmlnbiIsIG5vdXZlbGxlIGZlbmV0cmUgZCdlbnJlZ2lzdHJlbWVudABFCnNlcnZldXI6ICgyKSByZW1wbGlzc2FnZSBkdSBmb3JtdWxhaXJlIGV0IHNvdW1pc3Npb24gYXUgADEHCgA5By0-bW9uZ29sYWJzOiAoMykgZW52b2llIGRlcyBpbmZvcm0AgVIFcyBzdXIgACIJCgAsCQAyDjQpIHBlcnNpc3RlbmMAMxIAKwwAgTYKNSkgcgBvB2wnaWQgZHUAggIGYXUgcHJvamV0AIEiCgCCOgo2ACsKdG91dGVzIGxlcwCCbglzIGRlIGwndXRpbGlzYXRldXIAgnQUNykgYWZmaWNoAIIyBWUgbGEgcACCPQUnYWNjdWVpbCBhdmVjIHJlY2FwaXR1bGF0aWYAghQFY2EAYAYKCg&s=napkin)
 
 Numéro | Description 
