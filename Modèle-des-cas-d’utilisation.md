@@ -17,3 +17,4 @@ Cas D'utilisation | Description
 **UC1** | TODO
 **UC9** | TODO : ERIC : Description + diag. seq.
 ##cas d'utilisation UC9: Création d'une campagne
+![title création d'une campagne broswer->broswer: (1) clique "new campaign", nouvelle fenetre d'enregistrement broswer->serveur: (2) remplissage du formulaire et soumission au serveur serveur->mongolabs: (3) envoie des informations sur mongolabs mongolabs->mongolabs: (4) persistence des informations mongolabs->serveur: (5) renvoie l'id du nouveau projet serveur->broswer: (6) renvoie toutes les campagnes de l'utilisateur broswer->broswer: (7) affichage de la page d'accueil avec recapitulatif des capagnes]
