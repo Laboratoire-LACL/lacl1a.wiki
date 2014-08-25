@@ -1,5 +1,5 @@
 # Objectif
-Ce document a pour objectif de décrire le Contact d'Interface (CI) entre la partie serveur (Serveur) et le client embarqué (Client)   
+Ce document a pour objectif de décrire le Contrat d'Interface (CI) entre la partie serveur (Serveur) et le client embarqué (Client)   
 
 Tout utilisateur non autorisé recevra un 401 - réponse non autorisé à toute la demande.
 
