@@ -20,22 +20,28 @@ Actuellement, plusieurs entreprises telles que les Américains AT&T (M2X) et CIS
 Le projet permettra à l’industrie Française d’avoir une référence en termes de spécification et d’implantation de système IoT urbain conçu en prenant en compte les spécificités de notre culture de transport national. Cette contribution étant libre et publique, les industriels peuvent profiter des résultats afin qu’ils servent de cadre à leurs produits.
 
 ## le programme de recherche:
-Notre projet se déroule sur trois phases d’une année. La première phase (2015/2016) est dédiée à l’étude et la conception du Protocol T2P et d’un prototype de solution qui inclut les livrables suivants : 
+Notre projet se déroule sur trois phases d’une année. 
+### La première phase (2015/2016) 
+Elle est dédiée à l’étude et la conception du Protocol T2P et d’un prototype de solution qui inclut les livrables suivants : 
 -	un prototype de capteurs et d’écrans connectés à une Cloudlet
 -	un prototype d’application (Mobile, Tablette et PC) de collecte et contrôle 
 -	une ébauche du protocole T2P
 -	une publication dans une conférence afin de débattre sur la solution avec des experts
-La deuxième phase (2016/2017) est dédiée à l’étude de l’intégration de la solution avec les systèmes existants tels que les systèmes d’informations de régies publicitaires, les différents protocoles de communications entre objets connectés et les standards étrangers. Cette phase inclut les libérables suivant :
+### La deuxième phase (2016/2017) 
+Elle est dédiée à l’étude de l’intégration de la solution avec les systèmes existants tels que les systèmes d’informations de régies publicitaires, les différents protocoles de communications entre objets connectés et les standards étrangers. Cette phase inclut les libérables suivant :
 -	rapport d’étude sur l’intégration
 -	première version du protocole T2P
 -	réunion avec le groupe de travail IEEE afin de contribuer à l’effort de standardisation 
 -	publication des résultats dans un workshop IEEE IoT
-La troisième est dernière phase (2017) sera dédiée à la finalisation de la solution afin de faciliter sa transition vers le monde de l’industrie. Les livrables sont les suivants :
+### La troisième est dernière phase (2017) 
+Elle est dédiée à la finalisation de la solution afin de faciliter sa transition vers le monde de l’industrie. Les livrables sont les suivants :
 -	modélisation et impression 3D du design de la solution
 -	homologation de la solution selon la règlementation française
 -	étude de cas avec un essai pilote avec un partenaire en IdF
 -	publication des versions finales de la solution (matériel et logiciel)
 -	publication dans un journal de notre implantation référence avec l’étude de cas
+
+## Les verrous scientifiques
 Les verrous scientifiques sont multiples. Tout d’abord, l’usage de papier électronique sur des supports de grande taille est peu utilisé et la dynamicité de cette approche n’est pas assurée. Notre projet a pour but d’en faire la démonstration. Un second verrou porte sur l’emploi d’un système d’information dont certaines sources sont issues de capteurs placés sur des localités différentes. Enfin, les interactions entre les périphériques des usagers finaux et le système d’information du gestionnaire de transport ont une volumétrie importante. L’exploitation de ces requêtes dans des délais courts reste un autre verrou technique dont notre projet donnera la clé afin d’assurer une parfaite prise en compte des informations sur tous les points d’usages (arrêt, station, mode de transport).
 
 # Les composants du projet
